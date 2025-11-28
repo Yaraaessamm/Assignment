@@ -1,0 +1,21 @@
+1.forEach: works only on arrays, cannot use break/continue, uses a callback
+
+for...of: works with any iterable, break/continue allowed
+
+Use forEach for simple array iteration, for...of for more control or any iterable
+
+2.Hoisting: declarations (var, function) are moved to the top of their scope
+TDZ (Temporal Dead Zone): accessing let or const before declaration causes error
+
+3.==: compares values after type conversion
+
+===: compares value and type without conversion
+
+4.Catches errors and prevents program crash
+Important in async operations
+
+5.Conversion: explicit conversion by user
+Number("123"); // 123
+Coercion: implicit conversion by JavaScript
+"5" + 1; // "51"
+"5" - 1; // 4
